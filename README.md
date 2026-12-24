@@ -1,6 +1,6 @@
 # Dual-Rail Linear Power Supply (Rev 1.0)
 
-A compact, low-noise AC-to-±DC dual-rail linear power supply built around the classic **LM317** / **LM337** complementary adjustable regulators. Designed to take a single **18 V AC** wall-wart input and deliver a clean, regulated **±12.6 V** bipolar supply for analog and audio stages such as `fixed_gain_guitar_preamp`.
+A compact, low-noise AC-to-±DC dual-rail linear power supply built around the classic **LM317** / **LM337** complementary adjustable regulators. Designed to take a single **18 V AC** wall-wart input and deliver a clean, regulated **±12.6 V** bipolar supply for analog and audio stages such as [`fixed_gain_guitar_preamp`](https://github.com/zumar007/fixed_gain_guitar_preamp).
 
 ---
 
@@ -94,5 +94,5 @@ dual_rail_linear_psu/
 
 - **Schematic ERC (`kicad-cli sch erc`):** Passed — 0 errors.
 - **PCB DRC (`kicad-cli pcb drc`):** Passed — 0 errors, 0 unconnected pads.
-- **Manufacturing Readiness:** JLCPCB SMT BOM/CPL compatible (Basic Parts); production package exported locally via Fabrication Toolkit and distributed via GitHub Releases.
+- **Manufacturing Readiness:** JLCPCB SMT BOM/CPL compatible (Basic Parts); production package exported locally via Fabrication Toolkit and distributed via [GitHub Releases](https://github.com/zumar007/dual_rail_linear_psu/releases/latest).
 - **Hardware Validation:** Fabrication and bench bring-up pending.
