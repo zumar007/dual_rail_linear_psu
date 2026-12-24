@@ -1,0 +1,30 @@
+# Fabrication Toolkit / Production outputs
+production/
+**/production/
+*.zip
+
+# KiCad backups, locks, and cache files
+*-backups/
+**/*-backups/
+*.lck
+~*.lck
+fp-info-cache
+**/fp-info-cache
+*.kicad_prl
+*.bak
+*.bck
+*.tmp
+*.autosave
+*-cache.lib
+*.net
+*.rpt
+*.erc
+*.drc
+*.dsn
+*.ses
+
+# Editor / local history & OS files
+.history/
+**/.history/
+.DS_Store
+Thumbs.db
